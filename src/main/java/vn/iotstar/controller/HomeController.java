@@ -19,6 +19,6 @@ public class HomeController {
     public String home(Model model) {
         List<Video> top10Videos = videoService.findTop10Newest();
         model.addAttribute("top10Videos", top10Videos);
-        return "home";
+        return "web/home";
     }
 }

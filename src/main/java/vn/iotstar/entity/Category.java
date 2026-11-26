@@ -47,12 +47,30 @@ public class Category implements Serializable {
         this.categoryId = categoryId;
     }
 
+    // Alias cho id theo đúng chuẩn mẫu của giảng viên
+    public int getId() {
+        return this.categoryId;
+    }
+
+    public void setId(int id) {
+        this.categoryId = id;
+    }
+
     public String getCategoryname() {
         return this.categoryname;
     }
 
     public void setCategoryname(String categoryname) {
         this.categoryname = categoryname;
+    }
+
+    // Alias cho name theo đúng chuẩn mẫu của giảng viên
+    public String getName() {
+        return this.categoryname;
+    }
+
+    public void setName(String name) {
+        this.categoryname = name;
     }
 
     public String getImages() {

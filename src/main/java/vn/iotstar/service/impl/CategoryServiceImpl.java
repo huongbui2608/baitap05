@@ -29,9 +29,14 @@ public class CategoryServiceImpl implements ICategoryService {
     }
 
     @Override
+    public Page<Category> findByNameContaining(String keyword, Pageable page) {
+        return categoryRepo.findByNameContaining(keyword, page);
+    }
+
+    @Override
     public Page<Category> search(String keyword, Pageable pageable) {
         if (keyword != null && !keyword.trim().isEmpty()) {
-            return categoryRepo.findByCategorynameContaining(keyword.trim(), pageable);
+            return categoryRepo.findByNameContaining(keyword.trim(), pageable);
         }
         return categoryRepo.findAll(pageable);
     }

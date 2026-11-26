@@ -46,16 +46,40 @@
     <dependency>
       <groupId>org.apache.tomcat.embed</groupId>
       <artifactId>tomcat-embed-jasper</artifactId>
+      <scope>compile</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-tomcat</artifactId>
+      <scope>compile</scope>
     </dependency>
 
     <!-- JSTL Support (Jakarta) -->
     <dependency>
       <groupId>jakarta.servlet.jsp.jstl</groupId>
       <artifactId>jakarta.servlet.jsp.jstl-api</artifactId>
+      <scope>compile</scope>
     </dependency>
+
+    <dependency>
+      <groupId>jakarta.servlet.jsp</groupId>
+      <artifactId>jakarta.servlet.jsp-api</artifactId>
+      <version>4.0.0</version>
+      <scope>provided</scope>
+    </dependency>
+
     <dependency>
       <groupId>org.glassfish.web</groupId>
       <artifactId>jakarta.servlet.jsp.jstl</artifactId>
+      <scope>compile</scope>
+    </dependency>
+
+    <!-- SiteMesh 3 Starter -->
+    <dependency>
+      <groupId>org.sitemesh</groupId>
+      <artifactId>spring-boot-starter-sitemesh</artifactId>
+      <version>3.3.0-RC1</version>
     </dependency>
 
     <!-- SQL Server JDBC Driver -->
@@ -83,13 +107,6 @@
       <groupId>com.cloudinary</groupId>
       <artifactId>cloudinary-http44</artifactId>
       <version>1.36.0</version>
-    </dependency>
-
-    <!-- SiteMesh 3 -->
-    <dependency>
-      <groupId>org.sitemesh</groupId>
-      <artifactId>sitemesh</artifactId>
-      <version>3.0.1</version>
     </dependency>
 
     <!-- Spring Boot DevTools -->
